@@ -1,6 +1,6 @@
 # Tables in master.zip
 
-Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
+Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 17:12 CET.
 
 | Table | Rows | |
 |---|---:|---|
@@ -26,10 +26,25 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
 | altadv_vars | 278 |  |
 | alternate_currency | 14 |  |
 | auras | 26 |  |
+| bak_bot_spells_entries_20261220_bardsongs | 10 |  |
+| bak_bot_spells_entries_20261220_spellaudit | 65 |  |
 | bak_claude_damage_20260912_122123 | 27 |  |
+| bak_items_20261220_spellaudit | 62 |  |
+| bak_items_20261220_staticstrike | 2 |  |
+| bak_lootdrop_entries_20261220_lateritems | 683 |  |
 | bak_manashroud_20260912_134805 | 2 |  |
+| bak_merchantlist_20261220_lateritems | 848 |  |
+| bak_npc_spells_20261220_group4 | 1 |  |
 | bak_npc_spells_entries_20260912_114518 | 273 |  |
+| bak_npc_spells_entries_20261220_group4 | 18 |  |
+| bak_npc_spells_entries_20261220_levitatetest | 1 |  |
+| bak_npc_spells_entries_20261220_spellaudit | 44 |  |
 | bak_npc_spells_lvl61_20260912_114518 | 553 |  |
+| bak_spawnentry_20261220_group4 | 2 |  |
+| bak_spawnentry_20261220_questnpcs | 3 |  |
+| bak_spells_new_20261220_firebomb | 1 |  |
+| bak_starting_items_20261220_lateritems | 1 |  |
+| bak_tradeskill_recipe_20261220_lateritems | 66 |  |
 | bak_wiki_npctypes_20260912_140408 | 28089 |  |
 | banned_ips | 0 | structure only |
 | base_data | 1360 |  |
@@ -53,7 +68,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
 | bot_raid_roster | 0 | structure only |
 | bot_spell_casting_chances | 2472 |  |
 | bot_spell_settings | 0 | structure only |
-| bot_spells_entries | 1353 |  |
+| bot_spells_entries | 1279 |  |
 | bot_stances | 0 | structure only |
 | bot_starting_items | 0 |  |
 | bot_timers | 0 | structure only |
@@ -213,7 +228,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
 | logs | 0 | structure only |
 | logsys_categories | 75 |  |
 | lootdrop | 24219 |  |
-| lootdrop_entries | 93196 |  |
+| lootdrop_entries | 92513 |  |
 | loottable | 14830 |  |
 | loottable_entries | 25941 |  |
 | mail | 0 | structure only |
@@ -223,7 +238,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
 | merc_spell_lists | 8 |  |
 | merc_stats | 0 |  |
 | merc_weaponinfo | 0 |  |
-| merchantlist | 49522 |  |
+| merchantlist | 48674 |  |
 | merchantlist_temp | 0 | structure only |
 | merchantsets | 0 |  |
 | mercs | 0 | structure only |
@@ -237,7 +252,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
 | npc_spells | 522 |  |
 | npc_spells_effects | 30 |  |
 | npc_spells_effects_entries | 30 |  |
-| npc_spells_entries | 5134 |  |
+| npc_spells_entries | 5078 |  |
 | npc_types | 28090 |  |
 | npc_types_metadata | 0 |  |
 | npc_types_tint | 0 |  |
@@ -304,7 +319,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
 | respawn_times | 0 | structure only |
 | rule_sets | 1 |  |
 | rule_values | 941 |  |
-| saylink | 27512 |  |
+| saylink | 27575 |  |
 | server_scheduled_events | 0 |  |
 | shared_task_activity_state | 0 | structure only |
 | shared_task_dynamic_zones | 0 | structure only |
@@ -315,7 +330,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
 | skill_caps_bak_20261018 | 40651 |  |
 | spawn2 | 48503 |  |
 | spawn2_backup_2023_10_29 | 48643 |  |
-| spawn2_disabled | 38 |  |
+| spawn2_disabled | 49 |  |
 | spawn_condition_values | 255 |  |
 | spawn_conditions | 260 |  |
 | spawn_events | 472 |  |
@@ -323,7 +338,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
 | spawngroup | 36701 |  |
 | spell_buckets | 0 |  |
 | spells | 7836 |  |
-| spells_new | 8082 |  |
+| spells_new | 8083 |  |
 | spells_new_bak_20261025 | 8082 |  |
 | spire_analytic_event_counts | 0 | structure only |
 | spire_analytic_events | 0 | structure only |
@@ -336,7 +351,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 11:23 CET.
 | spire_users | 0 | structure only |
 | start_zones | 340 |  |
 | start_zones_bak_20260827 | 345 |  |
-| starting_items | 149 |  |
+| starting_items | 148 |  |
 | starting_items___ | 181 |  |
 | starting_items_backup_9243 | 236 |  |
 | starting_items_bak_20260827 | 149 |  |
