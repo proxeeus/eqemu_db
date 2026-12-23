@@ -35,7 +35,7 @@ Accounts are created on first login. To make yours a GM afterwards:
 
 ## This version
 
-- Published: 2026-12-20
-- Server build: pre-trilogy-merge-674-g7901d91a2bd7-dirty
+- Published: 2026-12-24
+- Server build: pre-trilogy-merge-745-g539e87ce2d0c
 - db_version: 9284 / 9045
-- 193 tables with rows (1524405 rows), 190 structure only, 13 views
+- 200 tables with rows (1525700 rows), 192 structure only, 13 views

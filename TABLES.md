@@ -1,6 +1,6 @@
 # Tables in master.zip
 
-Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 17:12 CET.
+Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 
 | Table | Rows | |
 |---|---:|---|
@@ -31,6 +31,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 17:12 CET.
 | bak_claude_damage_20260912_122123 | 27 |  |
 | bak_items_20261220_spellaudit | 62 |  |
 | bak_items_20261220_staticstrike | 2 |  |
+| bak_items_20261222_worneffects | 444 |  |
 | bak_lootdrop_entries_20261220_lateritems | 683 |  |
 | bak_manashroud_20260912_134805 | 2 |  |
 | bak_merchantlist_20261220_lateritems | 848 |  |
@@ -40,20 +41,27 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 17:12 CET.
 | bak_npc_spells_entries_20261220_levitatetest | 1 |  |
 | bak_npc_spells_entries_20261220_spellaudit | 44 |  |
 | bak_npc_spells_lvl61_20260912_114518 | 553 |  |
+| bak_npc_types_20261223_raidbosses | 619 |  |
 | bak_spawnentry_20261220_group4 | 2 |  |
 | bak_spawnentry_20261220_questnpcs | 3 |  |
 | bak_spells_new_20261220_firebomb | 1 |  |
+| bak_spells_new_20261222_worneffects | 4 |  |
 | bak_starting_items_20261220_lateritems | 1 |  |
 | bak_tradeskill_recipe_20261220_lateritems | 66 |  |
 | bak_wiki_npctypes_20260912_140408 | 28089 |  |
 | banned_ips | 0 | structure only |
 | base_data | 1360 |  |
 | blocked_spells | 0 |  |
-| books | 850 |  |
+| books | 854 |  |
 | bot_buffs | 0 | structure only |
-| bot_command_settings | 150 |  |
+| bot_command_settings | 151 |  |
 | bot_create_combinations | 16 |  |
 | bot_data | 0 | structure only |
+| bot_epic_bosses | 49 |  |
+| bot_epic_classes | 14 |  |
+| bot_epic_contracts | 0 | structure only |
+| bot_epic_finished | 0 | structure only |
+| bot_epic_steps | 70 |  |
 | bot_guilds | 0 | structure only |
 | bot_heal_rotation_members | 0 | structure only |
 | bot_heal_rotation_targets | 0 | structure only |
@@ -64,11 +72,12 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 17:12 CET.
 | bot_pet_buffs | 0 | structure only |
 | bot_pet_inventories | 0 | structure only |
 | bot_pets | 0 | structure only |
-| bot_raid_encounters | 42 |  |
+| bot_pull_policy | 0 |  |
+| bot_raid_encounters | 114 |  |
 | bot_raid_roster | 0 | structure only |
 | bot_spell_casting_chances | 2472 |  |
 | bot_spell_settings | 0 | structure only |
-| bot_spells_entries | 1279 |  |
+| bot_spells_entries | 1285 |  |
 | bot_stances | 0 | structure only |
 | bot_starting_items | 0 |  |
 | bot_timers | 0 | structure only |
@@ -176,7 +185,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 17:12 CET.
 | faction_values | 0 | structure only |
 | faction_values_prefix | 0 | structure only |
 | fear_hints | 0 |  |
-| fishing | 156 |  |
+| fishing | 157 |  |
 | forage | 485 |  |
 | friends | 0 | structure only |
 | global_loot | 0 |  |
@@ -227,10 +236,10 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 17:12 CET.
 | loginserver_world_server_registration | 0 | structure only |
 | logs | 0 | structure only |
 | logsys_categories | 75 |  |
-| lootdrop | 24219 |  |
+| lootdrop | 24220 |  |
 | lootdrop_entries | 92513 |  |
 | loottable | 14830 |  |
-| loottable_entries | 25941 |  |
+| loottable_entries | 25942 |  |
 | mail | 0 | structure only |
 | merc_armorinfo | 0 |  |
 | merc_buffs | 0 | structure only |
@@ -318,8 +327,8 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 17:12 CET.
 | reports | 0 | structure only |
 | respawn_times | 0 | structure only |
 | rule_sets | 1 |  |
-| rule_values | 941 |  |
-| saylink | 27575 |  |
+| rule_values | 949 |  |
+| saylink | 27577 |  |
 | server_scheduled_events | 0 |  |
 | shared_task_activity_state | 0 | structure only |
 | shared_task_dynamic_zones | 0 | structure only |
@@ -328,7 +337,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-20 17:12 CET.
 | sharedbank | 0 | structure only |
 | skill_caps | 32054 |  |
 | skill_caps_bak_20261018 | 40651 |  |
-| spawn2 | 48503 |  |
+| spawn2 | 48502 |  |
 | spawn2_backup_2023_10_29 | 48643 |  |
 | spawn2_disabled | 49 |  |
 | spawn_condition_values | 255 |  |
