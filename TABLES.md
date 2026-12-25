@@ -1,6 +1,6 @@
 # Tables in master.zip
 
-Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
+Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-26 00:03 CET.
 
 | Table | Rows | |
 |---|---:|---|
@@ -32,6 +32,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | bak_items_20261220_spellaudit | 62 |  |
 | bak_items_20261220_staticstrike | 2 |  |
 | bak_items_20261222_worneffects | 444 |  |
+| bak_items_20261224_spellaudit | 7 |  |
 | bak_lootdrop_entries_20261220_lateritems | 683 |  |
 | bak_manashroud_20260912_134805 | 2 |  |
 | bak_merchantlist_20261220_lateritems | 848 |  |
@@ -54,7 +55,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | blocked_spells | 0 |  |
 | books | 854 |  |
 | bot_buffs | 0 | structure only |
-| bot_command_settings | 151 |  |
+| bot_command_settings | 153 |  |
 | bot_create_combinations | 16 |  |
 | bot_data | 0 | structure only |
 | bot_epic_bosses | 49 |  |
@@ -62,6 +63,11 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | bot_epic_contracts | 0 | structure only |
 | bot_epic_finished | 0 | structure only |
 | bot_epic_steps | 70 |  |
+| bot_event_bosses | 3 |  |
+| bot_event_contracts | 0 | structure only |
+| bot_event_defs | 2 |  |
+| bot_event_finished | 0 | structure only |
+| bot_event_steps | 12 |  |
 | bot_guilds | 0 | structure only |
 | bot_heal_rotation_members | 0 | structure only |
 | bot_heal_rotation_targets | 0 | structure only |
@@ -73,7 +79,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | bot_pet_inventories | 0 | structure only |
 | bot_pets | 0 | structure only |
 | bot_pull_policy | 0 |  |
-| bot_raid_encounters | 114 |  |
+| bot_raid_encounters | 138 |  |
 | bot_raid_roster | 0 | structure only |
 | bot_spell_casting_chances | 2472 |  |
 | bot_spell_settings | 0 | structure only |
@@ -193,7 +199,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | goallists_backup_9_25_2022 | 337 |  |
 | graveyard | 0 |  |
 | grid | 17495 |  |
-| grid_entries | 485050 |  |
+| grid_entries | 390362 |  |
 | ground_spawns | 156 |  |
 | group_id | 0 | structure only |
 | group_leaders | 0 | structure only |
@@ -236,10 +242,10 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | loginserver_world_server_registration | 0 | structure only |
 | logs | 0 | structure only |
 | logsys_categories | 75 |  |
-| lootdrop | 24220 |  |
-| lootdrop_entries | 92513 |  |
+| lootdrop | 24225 |  |
+| lootdrop_entries | 92518 |  |
 | loottable | 14830 |  |
-| loottable_entries | 25942 |  |
+| loottable_entries | 25941 |  |
 | mail | 0 | structure only |
 | merc_armorinfo | 0 |  |
 | merc_buffs | 0 | structure only |
@@ -254,7 +260,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | name_filter | 0 |  |
 | npc_emotes | 2286 |  |
 | npc_faction | 20257 |  |
-| npc_faction_entries | 22571 |  |
+| npc_faction_entries | 22570 |  |
 | npc_faction_entries_prefix | 22332 |  |
 | npc_faction_prefix | 20196 |  |
 | npc_scale_global_base | 270 |  |
@@ -262,7 +268,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | npc_spells_effects | 30 |  |
 | npc_spells_effects_entries | 30 |  |
 | npc_spells_entries | 5078 |  |
-| npc_types | 28090 |  |
+| npc_types | 28091 |  |
 | npc_types_metadata | 0 |  |
 | npc_types_tint | 0 |  |
 | object | 524 |  |
@@ -327,7 +333,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | reports | 0 | structure only |
 | respawn_times | 0 | structure only |
 | rule_sets | 1 |  |
-| rule_values | 949 |  |
+| rule_values | 955 |  |
 | saylink | 27577 |  |
 | server_scheduled_events | 0 |  |
 | shared_task_activity_state | 0 | structure only |
@@ -343,8 +349,8 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | spawn_condition_values | 255 |  |
 | spawn_conditions | 260 |  |
 | spawn_events | 472 |  |
-| spawnentry | 71307 |  |
-| spawngroup | 36701 |  |
+| spawnentry | 71311 |  |
+| spawngroup | 36702 |  |
 | spell_buckets | 0 |  |
 | spells | 7836 |  |
 | spells_new | 8083 |  |
@@ -384,7 +390,7 @@ Made by `./eqctl publish-db` (eqemu-docker) on 2026-12-24 00:02 CET.
 | trilogy_message_board | 0 | structure only |
 | trilogy_model_map | 21 |  |
 | trilogy_zone_line_nodes | 227 |  |
-| trilogy_zone_points | 462 |  |
+| trilogy_zone_points | 484 |  |
 | trilogy_zone_points_backup_20260704 | 200 |  |
 | vaggroradius |  | view |
 | variables | 33 |  |
